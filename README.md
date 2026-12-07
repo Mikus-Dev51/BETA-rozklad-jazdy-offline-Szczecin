@@ -7,8 +7,8 @@ Główne funkcje
 * *Mapa wektorowa offline* oparta o silnik MapLibre GL
 * *Wyszukiwanie linii oraz wybór wariantów*
 * *Wizualizacja tras i przystanków na mapie* wraz z automatycznym dopasowaniem kamery.
-* *Rozkład odjazdów z przystanków* po kliknięciu przystanku na mapie (z uwzględnieniem kalendarza, kursów po północy w strefie `Europe/Warsaw` oraz oznaczeń przystanków na żądanie)(w trakcie implementacji)
-* *Ustawienia i lokalizacja na żądanie* (filtry rodzajów komunikacji, widoczność nazw ulic, ukrywanie przystanków bez zatrzymania oraz wskaźnik bieżącej pozycji włączany przyciskiem na mapie)(w trakcie implementacji)
+* (w trakcie) *Rozkład odjazdów z przystanków* po kliknięciu przystanku na mapie (z uwzględnieniem kalendarza, kursów po północy w strefie `Europe/Warsaw` oraz oznaczeń przystanków na żądanie)
+* (w trackie) *Ustawienia i lokalizacja na żądanie* (filtry rodzajów komunikacji, widoczność nazw ulic, ukrywanie przystanków bez zatrzymania oraz wskaźnik bieżącej pozycji włączany przyciskiem na mapie)
 
 Stack technologiczny
 
